@@ -1,0 +1,1 @@
+[[https://github.com/istsos/javascript-core/blob/master/images/class-structure.png|alt=class_structure]]
